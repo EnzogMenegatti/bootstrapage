@@ -1,0 +1,12 @@
+.cards {
+    display: flex;
+    padding-top: 5%;
+    padding-left: 10%;
+    padding-right: 10%;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.containers{
+    padding-top: 3%;
+}
